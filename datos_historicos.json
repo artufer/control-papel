@@ -6668,6 +6668,13 @@
    "d": 25,
    "maquina": "COLOR 2ª PLANTA",
    "q": 1
+  },
+  {
+   "y": 2026,
+   "m": 11,
+   "d": 25,
+   "maquina": "FAMILIA",
+   "q": 1
   }
  ],
  "entradas": [
