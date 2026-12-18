@@ -6724,6 +6724,13 @@
    "d": 3,
    "maquina": "AYUDA A DOMICILIO",
    "q": 1
+  },
+  {
+   "y": 2026,
+   "m": 12,
+   "d": 9,
+   "maquina": "COLOR PLANTA BAJA",
+   "q": 1
   }
  ],
  "entradas": [
