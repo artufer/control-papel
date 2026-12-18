@@ -6703,6 +6703,13 @@
    "d": 1,
    "maquina": "COLOR PLANTA BAJA",
    "q": 1
+  },
+  {
+   "y": 2026,
+   "m": 12,
+   "d": 3,
+   "maquina": "COLOR 2ª PLANTA",
+   "q": 1
   }
  ],
  "entradas": [
