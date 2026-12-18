@@ -6759,6 +6759,13 @@
    "d": 16,
    "maquina": "AYUDA A DOMICILIO",
    "q": 1
+  },
+  {
+   "y": 2026,
+   "m": 12,
+   "d": 17,
+   "maquina": "CONSUMO",
+   "q": 1
   }
  ],
  "entradas": [
