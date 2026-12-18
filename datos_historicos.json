@@ -6752,6 +6752,13 @@
    "d": 15,
    "maquina": "COLOR 2ª PLANTA",
    "q": 1
+  },
+  {
+   "y": 2026,
+   "m": 12,
+   "d": 16,
+   "maquina": "AYUDA A DOMICILIO",
+   "q": 1
   }
  ],
  "entradas": [
