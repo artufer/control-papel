@@ -6731,6 +6731,13 @@
    "d": 9,
    "maquina": "COLOR PLANTA BAJA",
    "q": 1
+  },
+  {
+   "y": 2026,
+   "m": 12,
+   "d": 10,
+   "maquina": "COOPERACIÓN",
+   "q": 1
   }
  ],
  "entradas": [
